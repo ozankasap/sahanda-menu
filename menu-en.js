@@ -1,5 +1,11 @@
 // English text keyed by the exact Turkish source. Prices and products remain in menu-data.js.
 window.MENU_EN = {
+  "ÇORBALAR": "Soups",
+  "Domates Çorbası": "Tomato Soup",
+  "Ezogelin Çorbası": "Ezogelin Soup",
+  "Mercimek Çorbası": "Lentil Soup",
+  "Tavuk Suyu Çorbası": "Chicken Broth Soup",
+  "Tarhana Çorbası": "Tarhana Soup",
   "Kahvaltı Tabağı": "Breakfast Plate",
   "2 Kişilik Kahvaltı": "Breakfast for Two",
   "3 Kişilik Kahvaltı": "Breakfast for Three",
@@ -184,3 +190,4 @@ window.MENU_EN = {
   "3 yumurta, piliç sosis, piliç sucuk, beyaz peynir, kaşar peyniri.": "3 eggs, chicken sausage, chicken sucuk, white cheese, kashar cheese.",
   "2 adet yumurta sarısı, 5 adet yumurta beyazı, piliç sucuk, patates, beyaz peynir.": "2 egg yolks, 5 egg whites, chicken sucuk, potato, white cheese."
 };
+

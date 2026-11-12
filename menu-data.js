@@ -7,7 +7,7 @@ window.DEFAULT_MENU = {
     {
       "id": "kahvalti",
       "title": "Kahvaltı",
-      "icon": "",
+      "icon": "🍳",
       "items": [
         {
           "name": "Kahvaltı Tabağı",
@@ -774,6 +774,38 @@ window.DEFAULT_MENU = {
       ]
     },
     {
+      "id": "corbalar",
+      "title": "ÇORBALAR",
+      "icon": "🍲",
+      "items": [
+        {
+          "name": "Domates Çorbası",
+          "description": "",
+          "price": 150
+        },
+        {
+          "name": "Ezogelin Çorbası",
+          "description": "",
+          "price": 150
+        },
+        {
+          "name": "Mercimek Çorbası",
+          "description": "",
+          "price": 150
+        },
+        {
+          "name": "Tavuk Suyu Çorbası",
+          "description": "",
+          "price": 150
+        },
+        {
+          "name": "Tarhana Çorbası",
+          "description": "",
+          "price": 150
+        }
+      ]
+    },
+    {
       "id": "soguk",
       "title": "Soğuk İçecekler",
       "icon": "🥤",
@@ -884,3 +916,4 @@ window.DEFAULT_MENU = {
     }
   ]
 };
+

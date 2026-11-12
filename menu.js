@@ -64,7 +64,7 @@
     toggle.lang = english ? 'tr' : 'en';
     document.querySelector('#instagram-callout').textContent = english ? 'Follow us on Instagram' : 'Bizi Instagram’dan takip edin';
     nav.setAttribute('aria-label', english ? 'Menu categories' : 'Menü kategorileri');
-    nav.innerHTML = data.categories.map(category => '<a data-category="' + esc(category.id) + '" href="#' + esc(category.id) + '">' + esc(category.icon) + ' ' + esc(translate(category.title).toLocaleUpperCase(language === 'tr' ? 'tr-TR' : 'en-GB')) + '</a>').join('');
+    nav.innerHTML = data.categories.map(category => '<a data-category="' + esc(category.id) + '" href="#' + esc(category.id) + '">' + '<span class="category-icon" aria-hidden="true">' + esc(category.icon) + '</span><span class="category-label">' + esc(translate(category.title).toLocaleUpperCase(language === 'tr' ? 'tr-TR' : 'en-GB')) + '</span></a>').join('');
     document.querySelector('#menu-content').innerHTML = data.categories.map(category =>
       '<section id="' + esc(category.id) + '" class="menu-category"><div class="category-heading"><h2>' + esc(category.icon) + ' ' + esc(translate(category.title).toLocaleUpperCase(language === 'tr' ? 'tr-TR' : 'en-GB')) + '</h2></div><div class="items">' +
       category.items.map(item => '<article class="menu-item"><div><h3>' + esc(translate(item.name)) + calories(category, item) + '</h3>' + (item.description ? '<p>' + esc(translate(item.description)) + '</p>' : '') + '</div><strong>' + money(item.price) + '</strong></article>').join('') + '</div></section>'
@@ -100,4 +100,5 @@
   }).observe(nav);
   render();
 })();
+
 

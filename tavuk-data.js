@@ -2,7 +2,7 @@ window.CHICKEN_ITEMS = [
   {
     "id": "urun-3",
     "name": "TAVUK BURGER",
-    "description": "Panelenmiş 120 Gr. Tavuk bonfile, Burger sosu, Iceberg, Kornişon turşu, Domates. 200 Gr. Patates ve 6 çeşit sos ile servis edilir.",
+    "description": "Panelenmiş 120 Gr. Tavuk bonfile, Burger sosu, Iceberg, Kornişon turşu, Domates. 200 Gr. Patates ve 6 çeşit sos (ranch, bbq, hardal, acı sos, ketçap, mayonez) ile servis edilir.",
     "price": 300,
     "image": "",
     "category": "tavuk"
@@ -10,7 +10,7 @@ window.CHICKEN_ITEMS = [
   {
     "id": "urun-4",
     "name": "PEYNİRLİ TAVUK BURGER",
-    "description": "Panelenmiş 110 Gr. Tavuk bonfile, Cheddar, Burger sosu, Iceberg, Kornişon turşu, Domates. 200 Gr. Patates ve 6 çeşit sos ile servis edilir.",
+    "description": "Panelenmiş 110 Gr. Tavuk bonfile, Cheddar, Burger sosu, Iceberg, Kornişon turşu, Domates. 200 Gr. Patates ve 6 çeşit sos (ranch, bbq, hardal, acı sos, ketçap, mayonez) ile servis edilir.",
     "price": 320,
     "image": "",
     "category": "tavuk"
@@ -18,7 +18,7 @@ window.CHICKEN_ITEMS = [
   {
     "id": "urun-5",
     "name": "ÇITIR DÜRÜM",
-    "description": "Tortilla ekmeğine sarılı, panelenmiş 110 Gr. Tavuk bonfile, Iceberg, Kornişon turşu. 200 Gr. Patates ve 6 çeşit sos ile servis edilir.",
+    "description": "Tortilla ekmeğine sarılı, panelenmiş 110 Gr. Tavuk bonfile, Iceberg, Kornişon turşu. 200 Gr. Patates ve 6 çeşit sos (ranch, bbq, hardal, acı sos, ketçap, mayonez) ile servis edilir.",
     "price": 300,
     "image": "",
     "category": "tavuk"
@@ -26,7 +26,7 @@ window.CHICKEN_ITEMS = [
   {
     "id": "urun-6",
     "name": "5'Lİ KANAT TABAĞI",
-    "description": "5 Adet panelenmiş kanat. 200 Gr. Patates ve 6 çeşit sos ile servis edilir.",
+    "description": "5 Adet panelenmiş kanat. 200 Gr. Patates ve 6 çeşit sos (ranch, bbq, hardal, acı sos, ketçap, mayonez) ile servis edilir.",
     "price": 320,
     "image": "",
     "category": "tavuk"
@@ -34,7 +34,7 @@ window.CHICKEN_ITEMS = [
   {
     "id": "urun-7",
     "name": "10'LU KANAT TABAĞI",
-    "description": "10 Adet panelenmiş kanat. 200 Gr. Patates ve 6 çeşit sos ile servis edilir.",
+    "description": "10 Adet panelenmiş kanat. 200 Gr. Patates ve 6 çeşit sos (ranch, bbq, hardal, acı sos, ketçap, mayonez) ile servis edilir.",
     "price": 400,
     "image": "",
     "category": "tavuk"
@@ -42,7 +42,7 @@ window.CHICKEN_ITEMS = [
   {
     "id": "urun-8",
     "name": "KARIŞIK KIZARTMA TABAĞI",
-    "description": "90 Gr. Panelenmiş tavuk, 4 adet sosis, 4 adet Sigara böreği, 4 Adet Soğan halkası. 200 Gr. Patates ve 6 çeşit sos ile servis edilir.",
+    "description": "90 Gr. Panelenmiş tavuk, 4 adet sosis, 4 adet Sigara böreği, 4 Adet Soğan halkası. 200 Gr. Patates ve 6 çeşit sos (ranch, bbq, hardal, acı sos, ketçap, mayonez) ile servis edilir.",
     "price": 380,
     "image": "",
     "category": "tavuk"
@@ -50,7 +50,7 @@ window.CHICKEN_ITEMS = [
   {
     "id": "urun-9",
     "name": "ŞNİTZEL",
-    "description": "170-190 Gr. Şnitzel, Pirinç pilavı. 200 Gr. Patates ve 6 çeşit sos ile servis edilir.",
+    "description": "170-190 Gr. Şnitzel, Pirinç pilavı. 200 Gr. Patates ve 6 çeşit sos (ranch, bbq, hardal, acı sos, ketçap, mayonez) ile servis edilir.",
     "price": 350,
     "image": "",
     "category": "tavuk"
@@ -58,7 +58,7 @@ window.CHICKEN_ITEMS = [
   {
     "id": "urun-10",
     "name": "TAVUK PARÇALARI",
-    "description": "6 Parça panelenmiş çıtır tavuk, 200 Gr. Patates ve 6 çeşit sos ile servis edilir.",
+    "description": "6 Parça panelenmiş çıtır tavuk, 200 Gr. Patates ve 6 çeşit sos (ranch, bbq, hardal, acı sos, ketçap, mayonez) ile servis edilir.",
     "price": 300,
     "image": "",
     "category": "tavuk"

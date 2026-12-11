@@ -4,7 +4,7 @@ window.CHICKEN_ITEMS = [
     "name": "TAVUK BURGER",
     "description": "Panelenmiş 120 Gr. Tavuk bonfile, Burger sosu, Iceberg, Kornişon turşu, Domates. 200 Gr. Patates ve 6 çeşit sos (ranch, bbq, hardal, acı sos, ketçap, mayonez) ile servis edilir.",
     "price": 300,
-    "image": "",
+    "image": "tavuk-burger.webp",
     "category": "tavuk"
   },
   {
@@ -12,7 +12,7 @@ window.CHICKEN_ITEMS = [
     "name": "PEYNİRLİ TAVUK BURGER",
     "description": "Panelenmiş 110 Gr. Tavuk bonfile, Cheddar, Burger sosu, Iceberg, Kornişon turşu, Domates. 200 Gr. Patates ve 6 çeşit sos (ranch, bbq, hardal, acı sos, ketçap, mayonez) ile servis edilir.",
     "price": 320,
-    "image": "",
+    "image": "tavuk-burger.webp",
     "category": "tavuk"
   },
   {
@@ -20,7 +20,7 @@ window.CHICKEN_ITEMS = [
     "name": "ÇITIR DÜRÜM",
     "description": "Tortilla ekmeğine sarılı, panelenmiş 110 Gr. Tavuk bonfile, Iceberg, Kornişon turşu. 200 Gr. Patates ve 6 çeşit sos (ranch, bbq, hardal, acı sos, ketçap, mayonez) ile servis edilir.",
     "price": 300,
-    "image": "",
+    "image": "citir-durum.webp",
     "category": "tavuk"
   },
   {
@@ -28,7 +28,7 @@ window.CHICKEN_ITEMS = [
     "name": "5'Lİ KANAT TABAĞI",
     "description": "5 Adet panelenmiş kanat. 200 Gr. Patates ve 6 çeşit sos (ranch, bbq, hardal, acı sos, ketçap, mayonez) ile servis edilir.",
     "price": 320,
-    "image": "",
+    "image": "kanat-5.webp",
     "category": "tavuk"
   },
   {
@@ -36,7 +36,7 @@ window.CHICKEN_ITEMS = [
     "name": "10'LU KANAT TABAĞI",
     "description": "10 Adet panelenmiş kanat. 200 Gr. Patates ve 6 çeşit sos (ranch, bbq, hardal, acı sos, ketçap, mayonez) ile servis edilir.",
     "price": 400,
-    "image": "",
+    "image": "kanat-10.webp",
     "category": "tavuk"
   },
   {
@@ -52,7 +52,7 @@ window.CHICKEN_ITEMS = [
     "name": "ŞNİTZEL",
     "description": "170-190 Gr. Şnitzel, Pirinç pilavı. 200 Gr. Patates ve 6 çeşit sos (ranch, bbq, hardal, acı sos, ketçap, mayonez) ile servis edilir.",
     "price": 350,
-    "image": "",
+    "image": "snitzel.webp",
     "category": "tavuk"
   },
   {

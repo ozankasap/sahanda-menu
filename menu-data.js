@@ -5,38 +5,6 @@ window.DEFAULT_MENU = {
   "taxNote": "Fiyatlarımıza KDV dahildir.",
   "categories": [
     {
-      "id": "corbalar",
-      "title": "ÇORBALAR",
-      "icon": "🍲",
-      "items": [
-        {
-          "name": "Domates Çorbası",
-          "description": "",
-          "price": 150
-        },
-        {
-          "name": "Ezogelin Çorbası",
-          "description": "",
-          "price": 150
-        },
-        {
-          "name": "Mercimek Çorbası",
-          "description": "",
-          "price": 150
-        },
-        {
-          "name": "Tavuk Suyu Çorbası",
-          "description": "",
-          "price": 150
-        },
-        {
-          "name": "Tarhana Çorbası",
-          "description": "",
-          "price": 150
-        }
-      ]
-    },
-    {
       "id": "kahvalti",
       "title": "Kahvaltı",
       "icon": "🍳",
@@ -916,4 +884,3 @@ window.DEFAULT_MENU = {
     }
   ]
 };
-
